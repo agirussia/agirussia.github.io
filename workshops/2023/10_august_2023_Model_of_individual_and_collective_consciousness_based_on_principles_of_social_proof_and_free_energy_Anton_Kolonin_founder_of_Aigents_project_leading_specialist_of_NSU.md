@@ -2,6 +2,7 @@
 [![Watch the video](https://img.youtube.com/vi/tE5SS9kVEAM/hqdefault.jpg)](https://youtu.be/tE5SS9kVEAM)
 
 - [Краткая версия доклада - на ВКВидео](https://vkvideo.ru/video-210968399_456239143)
+- [Полная версия доклада - на ВКВидео](https://vkvideo.ru/video-210968399_456239125)
 
 ## Суммаризация семинара:
 
