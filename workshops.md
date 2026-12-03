@@ -4,17 +4,6 @@
 
 Онлайн-семинары проводятся по четвергам в 17:00 (октябрь-март) или 18:00 (апрель-сентябрь) по Москве [https://aigents.timepad.ru/event/1412596/](https://aigents.timepad.ru/event/1412596/) - регистрация требуется на каждое мероприятие отдельно - внизу страницы (добавление через календарь справа в timepad не работает) - ссылка на [Ktalk](https://kontur.ru/talk) придет по почте за час до начала очередного семинара. Также ссылка на подключение публикуется в группе https://t.me/agirussia за 5 минут до начала семинара. Вход на семинары предусмотрен только с полностью указанными действительными именем и фамилией и включенным видео (для предотвращения "онлайн-хулиганства"). 
 
-### 26-28 ноября 2026 - AI Journey — международная конференция по AI (Москва, Сбер)
-- https://aij.ru/
-
-### 3 декабря 2026 17:00 мск - Мультиагентные системы 3.0 и генеративный ИИ - Алексей Незнанов (к.т.н., доцент, Senior Data Scientist в STISS, доцент Факультета компьютерных наук НИУ ВШЭ)
-- [презентация](https://github.com/agirussia/agirussia.github.io/blob/main/presentations/2026/Neznanov-ObjectAttributeData_2026-10_Full.pdf)
-- http://cs.hse.ru/ai/issa
-- http://postnauka.ru/author/a_neznanov
-- https://yandex.ru/video/preview/803415799613384695
-- https://cs.hse.ru/dse/announcements/1197543694.html
-- https://stiss.ru
-
 ### 9-11 декабря 2026 - Открытая конференция ИСП РАН (Москва, МИСиС)
 - https://www.isprasopen.ru/
 
@@ -65,6 +54,17 @@
 *Мы приглашаем спикеров со своими темами!*
 
 ## Прошедшие семинары и мероприятия
+
+### 26-28 ноября 2026 - AI Journey — международная конференция по AI (Москва, Сбер)
+- https://aij.ru/
+
+### 3 декабря 2026 17:00 мск - Мультиагентные системы 3.0 и генеративный ИИ - Алексей Незнанов (к.т.н., доцент, Senior Data Scientist в STISS, доцент Факультета компьютерных наук НИУ ВШЭ)
+- [презентация](https://github.com/agirussia/agirussia.github.io/blob/main/presentations/2026/Neznanov-ObjectAttributeData_2026-10_Full.pdf)
+- http://cs.hse.ru/ai/issa
+- http://postnauka.ru/author/a_neznanov
+- https://yandex.ru/video/preview/803415799613384695
+- https://cs.hse.ru/dse/announcements/1197543694.html
+- https://stiss.ru
 
 ### 19 ноября 2026 17:00 мск - Прикладная разработка с ИИ-агентами - Александр Каштанов
 [![Watch the video](https://img.youtube.com/vi/R0slHQDvCe8/hqdefault.jpg)](https://youtu.be/R0slHQDvCe8)
