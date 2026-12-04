@@ -64,7 +64,8 @@
 - [видео в ВК](https://vkvideo.ru/video-210968399_456239271)
 - [видео в RUTUBE](https://rutube.ru/video/1b0e7a9c8755ebc437adb3cd60957568/)
 - [расшифровка](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2026/multiagentnye_sistemy_3_0_i_generativnyy_ii_aleksey_neznanov.md)
-- [презентация](https://github.com/agirussia/agirussia.github.io/blob/main/presentations/2026/Neznanov-ObjectAttributeData_2026-10_Full.pdf)
+- [презентация - к докладу](https://github.com/agirussia/agirussia.github.io/blob/main/presentations/2026/Neznanov_AI_Agents_2026-12_small.pdf)
+- [презентация - предыдущая](https://github.com/agirussia/agirussia.github.io/blob/main/presentations/2026/Neznanov-ObjectAttributeData_2026-10_Full.pdf)
 - http://cs.hse.ru/ai/issa
 - http://postnauka.ru/author/a_neznanov
 - https://yandex.ru/video/preview/803415799613384695
