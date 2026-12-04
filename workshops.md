@@ -59,6 +59,11 @@
 - https://aij.ru/
 
 ### 3 декабря 2026 17:00 мск - Мультиагентные системы 3.0 и генеративный ИИ - Алексей Незнанов (к.т.н., доцент, Senior Data Scientist в STISS, доцент Факультета компьютерных наук НИУ ВШЭ)
+[![Watch the video](https://img.youtube.com/vi/c_DkiZgiQAs/hqdefault.jpg)](https://youtu.be/c_DkiZgiQAs)
+- [видео в Telegram](https://t.me/agitopics/53344/92007)
+- [видео в ВК](https://vkvideo.ru/video-210968399_456239271)
+- [видео в RUTUBE](https://rutube.ru/video/1b0e7a9c8755ebc437adb3cd60957568/)
+- [расшифровка](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2026/multiagentnye_sistemy_3_0_i_generativnyy_ii_aleksey_neznanov.md)
 - [презентация](https://github.com/agirussia/agirussia.github.io/blob/main/presentations/2026/Neznanov-ObjectAttributeData_2026-10_Full.pdf)
 - http://cs.hse.ru/ai/issa
 - http://postnauka.ru/author/a_neznanov
