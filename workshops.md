@@ -55,9 +55,6 @@
 
 ## Прошедшие семинары и мероприятия
 
-### 26-28 ноября 2026 - AI Journey — международная конференция по AI (Москва, Сбер)
-- https://aij.ru/
-
 ### 3 декабря 2026 17:00 мск - Мультиагентные системы 3.0 и генеративный ИИ - Алексей Незнанов (к.т.н., доцент, Senior Data Scientist в STISS, доцент Факультета компьютерных наук НИУ ВШЭ)
 [![Watch the video](https://img.youtube.com/vi/c_DkiZgiQAs/hqdefault.jpg)](https://youtu.be/c_DkiZgiQAs)
 - [видео в Telegram](https://t.me/agitopics/53344/92007)
@@ -71,6 +68,10 @@
 - https://yandex.ru/video/preview/803415799613384695
 - https://cs.hse.ru/dse/announcements/1197543694.html
 - https://stiss.ru
+
+### 26-28 ноября 2026 - AI Journey — международная конференция по AI (Москва, Сбер)
+- https://aij.ru/
+- [Когнитивная архитектура и поведенческая модель, основанные на принципах социального доказательства и ресурсных ограничений - Антон Колонин](https://aij.ru/program?concreteDate=2026-11-28&streamId=92&topicId=255)
 
 ### 19 ноября 2026 17:00 мск - Прикладная разработка с ИИ-агентами - Александр Каштанов
 [![Watch the video](https://img.youtube.com/vi/R0slHQDvCe8/hqdefault.jpg)](https://youtu.be/R0slHQDvCe8)
