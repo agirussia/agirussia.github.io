@@ -69,6 +69,8 @@
   - EMNLP A https://2022.emnlp.org/calls/papers/Important-Dates	Submission Deadline: Jun 17, 2022, Conference: Abu Dhabi, December 9-11, 2022
   - AAAI A https://aaai.org/Conferences/AAAI-23/ August 8, 2022: Abstracts due, Conference: February 7-14, 2023 at the Walter E. Washington Convention Center in Washington, DC, USA.
 - **Российские / Russian**
+  - https://mathai.club/ru/ - Международная конференция по математике искусственного интеллекта (Абу-Даби) 22–24 марта 2027
+  - https://congrsysalgbai.ru/ru/ - Международная конференция "МАТЕМАТИКА ИСКУССТВЕННОГО ИНТЕЛЛЕКТА" в Математическом центре Сириус (Сочи) 17-21 мая 2027 года
   - http://neuroinfo.ru/ - "НЕЙРОИНФОРМАТИКА" – вопросы теории и приложений искусственных нейронных сетей, проблемы нейробиологии и системной биофизики, задачи адаптивного поведения и когнитивных исследований и другие актуальные проблемы нейронаук
   - https://www.isprasopen.ru/ - Открытая конференция ИСП РАН
   - https://dialogue-conf.org/ - INTERNATIONAL CONFERENCE on Computational Linguistics and Intellectual Technologies / Компьютерная лингвистика и интеллектуальные технологии
@@ -84,7 +86,6 @@
   - http://itnt-conf.org/ - Международная конференция и молодёжная школа «Информационные технологии и нанотехнологии»
   - https://usbereit.ieeesiberia.org/ - IEEE Ural-Siberian Conference on Biomedical Engineering, Radioelectronics and Information Technology (USBEREIT)
   - https://edm.ieeesiberia.org/ - IEEE International Conference of Young Professionals in Electron Devices and Materials (EDM)
-  - https://mathai.club/ru/ - Международная конференция по математике искусственного интеллекта (март-апрель)
   - http://math.nsc.ru/conference/zont/23/ Международная конференция «Знания-Онтологии-Теории», 2–6 октября 2023 (1 раз в 2 года) 
 
 ### [Больше ссылок в табличке](https://docs.google.com/spreadsheets/d/1Ilm3hu9aewpQc-Mjl8xChjkKXr21gnh0aQ74EnhygX4/edit#gid=1528578624)
