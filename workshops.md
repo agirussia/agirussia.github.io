@@ -72,7 +72,6 @@
 - [видео в ВК](https://vkvideo.ru/video-210968399_456239272)
 - [видео в RUTUBE](https://rutube.ru/video/471783d267691b747efa6ce256ef2ffb/)
 - [расшифровка](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2026/spaykovoe_obuchenie_s_podkrepleniem_ot_model_free_k_model_based_mihail_kiselev_rukovoditel_laboratorii_neyromorfnyh_vych.md)
-- [расшифровка предыдущего доклада](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2025/13_january_2025_Fully_Spiking_Implementation_of_Reinforcement_Learning.md)
 - https://www.researchgate.net/profile/Mikhail-Kiselev-5
 
 ### 3 декабря 2026 17:00 мск - Мультиагентные системы 3.0 и генеративный ИИ - Алексей Незнанов (к.т.н., доцент, Senior Data Scientist в STISS, доцент Факультета компьютерных наук НИУ ВШЭ)
