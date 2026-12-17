@@ -4,10 +4,6 @@
 
 Онлайн-семинары проводятся по четвергам в 17:00 (октябрь-март) или 18:00 (апрель-сентябрь) по Москве [https://aigents.timepad.ru/event/1412596/](https://aigents.timepad.ru/event/1412596/) - регистрация требуется на каждое мероприятие отдельно - внизу страницы (добавление через календарь справа в timepad не работает) - ссылка на [Ktalk](https://kontur.ru/talk) придет по почте за час до начала очередного семинара. Также ссылка на подключение публикуется в группе https://t.me/agirussia за 5 минут до начала семинара. Вход на семинары предусмотрен только с полностью указанными действительными именем и фамилией и включенным видео (для предотвращения "онлайн-хулиганства"). 
 
-### 17 декабря 2026 17:00 мск - Спайковое обучение с подкреплением - от model-free к model-based - Михаил Киселев (руководитель лаборатории нейроморфных вычислений Чувашского государственного университета)
-- [расшифровка предыдущего доклада](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2025/13_january_2025_Fully_Spiking_Implementation_of_Reinforcement_Learning.md)
-- https://www.researchgate.net/profile/Mikhail-Kiselev-5
-
 ### 24 декабря 2026 17:00 мск - Диагностирование AGI - Алексей Потапов (д.т.н., доцент, директор по AGI SingularityNET, технический директор SingularityLab) - уточняется
 
 ### 31 декабря 2026 17:00 мск - Встреча Нового Года!
@@ -69,6 +65,15 @@
 *Мы приглашаем спикеров со своими темами!*
 
 ## Прошедшие семинары и мероприятия
+
+### 17 декабря 2026 17:00 мск - Спайковое обучение с подкреплением - от model-free к model-based - Михаил Киселев (руководитель лаборатории нейроморфных вычислений Чувашского государственного университета)
+[![Watch the video](https://img.youtube.com/vi/UUlL4aQbJj0/hqdefault.jpg)](https://youtu.be/UUlL4aQbJj0)
+- [видео в Telegram](https://t.me/agitopics/53344/92979)
+- [видео в ВК](https://vkvideo.ru/video-210968399_456239272)
+- [видео в RUTUBE](https://rutube.ru/video/471783d267691b747efa6ce256ef2ffb/)
+- [расшифровка](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2026/spaykovoe_obuchenie_s_podkrepleniem_ot_model_free_k_model_based_mihail_kiselev_rukovoditel_laboratorii_neyromorfnyh_vych.md)
+- [расшифровка предыдущего доклада](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2025/13_january_2025_Fully_Spiking_Implementation_of_Reinforcement_Learning.md)
+- https://www.researchgate.net/profile/Mikhail-Kiselev-5
 
 ### 3 декабря 2026 17:00 мск - Мультиагентные системы 3.0 и генеративный ИИ - Алексей Незнанов (к.т.н., доцент, Senior Data Scientist в STISS, доцент Факультета компьютерных наук НИУ ВШЭ)
 [![Watch the video](https://img.youtube.com/vi/c_DkiZgiQAs/hqdefault.jpg)](https://youtu.be/c_DkiZgiQAs)
