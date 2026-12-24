@@ -1,4 +1,12 @@
 # 24 декабря 2026 г. - Вершина AGI-айсберга или за пределами следующего токена - Алексей Потапов (д.т.н., доцент, директор по AGI SingularityNET, технический директор SingularityLab)
+[![Watch the video](https://img.youtube.com/vi/o6KXKBGtN8Q/hqdefault.jpg)](https://youtu.be/o6KXKBGtN8Q)
+- [видео в Telegram](https://t.me/agitopics/53344/93591)
+- [видео в ВК](https://vkvideo.ru/video-210968399_456239273)
+- [видео в RUTUBE](https://rutube.ru/video/916cf7e0c6d6f0c4a5dedb809414bf7a/)
+- [расшифровка](https://github.com/agirussia/agirussia.github.io/blob/main/workshops/2026/vershina_agi_aysberga_ili_za_predelami_sleduyuschego_tokena_aleksey_potapov_d_t_n_dotsent_direktor_po_agi_singularitynet.md)
+- https://www.litres.ru/book/a-s-potapov/iskusstvennyy-intellekt-i-universalnoe-myshlenie-27349016/
+- https://www.researchgate.net/profile/Alexey-Potapov-2
+- https://scholar.google.com/citations?user=pBIU5fcAAAAJ&hl=ru
 
 ---
 
