@@ -64,6 +64,7 @@
 ## Прошедшие семинары и мероприятия
 
 ### 24 декабря 2026 17:00 мск - Вершина AGI-айсберга или за пределами следующего токена - Алексей Потапов (д.т.н., доцент, директор по AGI SingularityNET, технический директор SingularityLab)
+[![Watch the video](https://img.youtube.com/vi/o6KXKBGtN8Q/hqdefault.jpg)](https://youtu.be/o6KXKBGtN8Q)
 - [видео в Telegram](https://t.me/agitopics/53344/93591)
 - [видео в ВК](https://vkvideo.ru/video-210968399_456239273)
 - [видео в RUTUBE](https://rutube.ru/video/916cf7e0c6d6f0c4a5dedb809414bf7a/)
