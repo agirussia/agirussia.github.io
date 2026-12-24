@@ -4,11 +4,6 @@
 
 Онлайн-семинары проводятся по четвергам в 17:00 (октябрь-март) или 18:00 (апрель-сентябрь) по Москве [https://aigents.timepad.ru/event/1412596/](https://aigents.timepad.ru/event/1412596/) - регистрация требуется на каждое мероприятие отдельно - внизу страницы (добавление через календарь справа в timepad не работает) - ссылка на [Ktalk](https://kontur.ru/talk) придет по почте за час до начала очередного семинара. Также ссылка на подключение публикуется в группе https://t.me/agirussia за 5 минут до начала семинара. Вход на семинары предусмотрен только с полностью указанными действительными именем и фамилией и включенным видео (для предотвращения "онлайн-хулиганства"). 
 
-### 24 декабря 2026 17:00 мск - Вершина AGI-айсберга или за пределами следующего токена - Алексей Потапов (д.т.н., доцент, директор по AGI SingularityNET, технический директор SingularityLab)
-- https://www.litres.ru/book/a-s-potapov/iskusstvennyy-intellekt-i-universalnoe-myshlenie-27349016/
-- https://www.researchgate.net/profile/Alexey-Potapov-2
-- https://scholar.google.com/citations?user=pBIU5fcAAAAJ&hl=ru
-
 ### 31 декабря 2026 17:00 мск - Встреча Нового Года!
 
 ### 7 января 2027 17:00 мск - Встреча Рождества!
@@ -67,6 +62,14 @@
 *Мы приглашаем спикеров со своими темами!*
 
 ## Прошедшие семинары и мероприятия
+
+### 24 декабря 2026 17:00 мск - Вершина AGI-айсберга или за пределами следующего токена - Алексей Потапов (д.т.н., доцент, директор по AGI SingularityNET, технический директор SingularityLab)
+- [видео в Telegram]()
+- [видео в ВК](https://vkvideo.ru/video-210968399_456239273)
+- [видео в RUTUBE]()
+- https://www.litres.ru/book/a-s-potapov/iskusstvennyy-intellekt-i-universalnoe-myshlenie-27349016/
+- https://www.researchgate.net/profile/Alexey-Potapov-2
+- https://scholar.google.com/citations?user=pBIU5fcAAAAJ&hl=ru
 
 ### 17 декабря 2026 17:00 мск - Спайковое обучение с подкреплением - от model-free к model-based - Михаил Киселев (руководитель лаборатории нейроморфных вычислений Чувашского государственного университета)
 [![Watch the video](https://img.youtube.com/vi/UUlL4aQbJj0/hqdefault.jpg)](https://youtu.be/UUlL4aQbJj0)
